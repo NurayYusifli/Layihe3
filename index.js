@@ -147,22 +147,6 @@ function number_input(input) {
 number_input(left_input);
 number_input(right_input);
 
-// function number(input) {
-//     .addEventListener('click', () => {
-//         let value = input.value
-//             .replace(',', '.')
-//             .replace(/[^0-9.]/g, '')
-//             .replace(/\.(?=.*\.)/g, '');
-
-//         value = value.replace(/(\.\d{5})\d+/g, '$1');
-
-//         input.value = value;
-//     });
-// }
-
-// number(left_input);
-// number(right_input);
-
 let left_default = "RUB";
 let right_default = "USD";  
 
@@ -249,7 +233,7 @@ same_default ();
 
 
 function left_display_text (){
-fetch(`https://v6.exchangerate-api.com/v6/b46a81b3c1f2f33bda46509b/pair/${left_default}/${right_default}/1`)
+fetch(`https://v6.exchangerate-api.com/v6/bf215d7dadbe48014d599221/pair/${left_default}/${right_default}/1`)
         .then((data) => {
             return data.json();
         })
@@ -262,7 +246,7 @@ left_display_text ();
 
 
 function right_display_text (){
-fetch(`https://v6.exchangerate-api.com/v6/b46a81b3c1f2f33bda46509b/pair/${right_default}/${left_default}/1`)
+fetch(`https://v6.exchangerate-api.com/v6/bf215d7dadbe48014d599221/pair/${right_default}/${left_default}/1`)
         .then((data) => {
             return data.json();
         })
@@ -276,7 +260,7 @@ right_display_text ();
 left_input.value = 100;
 
 function left_fun (){
-    fetch(`https://v6.exchangerate-api.com/v6/b46a81b3c1f2f33bda46509b/pair/${left_default}/${right_default}/${left_input.value}`)
+    fetch(`https://v6.exchangerate-api.com/v6/bf215d7dadbe48014d599221/pair/${left_default}/${right_default}/${left_input.value}`)
                 .then((data) => {
                     return data.json();
                 })
@@ -297,7 +281,7 @@ if(left_input.value != 0){
 
 
 function right_fun (){
-    fetch(`https://v6.exchangerate-api.com/v6/b46a81b3c1f2f33bda46509b/pair/${right_default}/${left_default}/${right_input.value}`)
+    fetch(`https://v6.exchangerate-api.com/v6/bf215d7dadbe48014d599221/pair/${right_default}/${left_default}/${right_input.value}`)
                 .then((data) => {
                     return data.json();
                 })
